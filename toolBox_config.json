@@ -1,0 +1,14 @@
+[
+    {
+        "script_path": "//rdfs01/Dev1CommonTech/100_TA/Rigging/personal/Arturo/dev/panelOfScripts/scripts/animateABlendshapeGeo.py", 
+        "function_name": "setup_blendshape_and_animation", 
+        "id": "d2c28221-3501-4067-a602-c984ec0d38a6", 
+        "label": "animation to AU Geo"
+    }, 
+    {
+        "script_path": "//rdfs01/Dev1CommonTech/100_TA/Rigging/personal/Arturo/dev/panelOfScripts/scripts/compareVertexBifrost01.py", 
+        "function_name": "run_bifrost_comparison", 
+        "id": "7f2eafcc-c592-408a-bec2-1c27abde12b8", 
+        "label": "vertex compare bifrost"
+    }
+]

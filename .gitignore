@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Maya
+*.ma
+*.mb
+*.mel
+*.log
